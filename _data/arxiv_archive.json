@@ -1,6 +1,34 @@
 {
-  "last_updated": 1795875632,
+  "last_updated": 1795906707,
   "papers": [
+    {
+      "arxiv_id": "2610.40162",
+      "title": "Fisher Contrastive Learning to Mitigate Feature Suppression: A Case Study in Acute Promyelocytic Leukemia Diagnosis",
+      "authors": [
+        "Shushan Wu",
+        "Yongkai Chen",
+        "Xilin Gong",
+        "Yufang Liu",
+        "Wenxuan Zhong",
+        "Ping Ma"
+      ],
+      "abstract": "Self-supervised contrastive learning (SSCL) learns representations by contrasting augmented views of the same sample, but it can exhibit feature suppression, where dominant or easy-to-learn factors suppress other class-relevant signals, degrading the performance of representations, particularly in high-dimensional data with heterogeneous features. We introduce Fisher Contrastive Learning (FCL), which uses a regularized Fisher trace criterion to address feature suppression. FCL learns embeddings by maximizing the discriminative strength of Fisher discriminant functions, producing representations that preserve class-relevant information implied by the augmentation process. We prove that the representations learned by FCL could alleviate the feature suppression effects. We demonstrate FCL on simulated benchmarks designed to induce feature suppression and on a real-world biomedical application, pretraining on large white blood cell microscopy image dataset and transfer learning for diagnosis of acute promyelocytic leukemia in an external cohort. In all experiments, FCL outperforms the self-supervised baselines and yields more robust and discriminative representations.",
+      "published": "October 29, 2026",
+      "published_raw": "2026-10-29T14:37:20Z",
+      "updated_raw": "2026-10-29T14:37:20Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2610.40162v1",
+      "arxiv_url": "https://arxiv.org/abs/2610.40162v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1793359697,
+      "archived_timestamp": 1795906707
+    },
     {
       "arxiv_id": "2610.39558",
       "title": "TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models",
