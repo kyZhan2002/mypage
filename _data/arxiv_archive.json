@@ -1,6 +1,59 @@
 {
-  "last_updated": 1795962220,
+  "last_updated": 1795994524,
   "papers": [
+    {
+      "arxiv_id": "2611.00438",
+      "title": "Statistical Inference under Performativity: From Policy Feedback to Self-Evolving Systems",
+      "authors": [
+        "Tianwei Gao",
+        "Garrett G. Wen",
+        "Huiying Zhong",
+        "Lihua Lei",
+        "Weijie Su",
+        "Zhun Deng"
+      ],
+      "abstract": "Performativity arises when prediction-informed decisions change the data-generating process, creating feedback between deployment and learning. This phenomenon occurs in policy-making and in self-evolving AI systems that shape their own future training data. Statistical inference is challenging because estimation errors in earlier predictors affect subsequent data distributions and propagate into later updates. We develop an end-to-end framework for statistical inference under performativity. For repeated risk minimization and repeated gradient descent, we establish central limit theorems at fixed deployment rounds and derive covariance recursions that capture both current-round sampling variation and uncertainty inherited from earlier deployments. We develop consistent covariance estimators using policy perturbations and score matching. These results can yield asymptotically valid confidence regions for population iterates and the performative stable point. We further extend prediction-powered inference to this dynamic setting, combining labeled observations with predictions on additional unlabeled data to improve statistical efficiency. We evaluate our framework in synthetic, semi-synthetic educational, and self-evolving large language model routing settings. Our experiments demonstrate that ignoring propagated uncertainty can lead to substantial undercoverage even after repeated retraining. Together, these results provide statistical tools for learning systems that help determine the distributions from which they learn. Our work establish a complete statistical inference under performativity, introducing new challenges and inference settings that we believe will provide substantial value to policy-making, statistics, and machine learning.",
+      "published": "October 30, 2026",
+      "published_raw": "2026-10-30T22:45:28Z",
+      "updated_raw": "2026-10-30T22:45:28Z",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "primary_category": "cs.LG",
+      "pdf_link": "https://arxiv.org/pdf/2611.00438v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.00438v1",
+      "matched_by": [
+        "author:Weijie Su"
+      ],
+      "added_timestamp": 1793710381,
+      "archived_timestamp": 1795994524
+    },
+    {
+      "arxiv_id": "2610.42109",
+      "title": "Regret-Optimal Wasserstein-Robust Linear Regression",
+      "authors": [
+        "Sloan Nietert",
+        "Daniel Kuhn"
+      ],
+      "abstract": "Distributionally robust optimization (DRO) minimizes worst-case risk under distributional uncertainty, but its decisions can be suboptimal in terms of their excess risk, or regret. We study this gap for multivariate least-squares regression, assuming that the observed source law and unknown target law differ by an adversarial 2-Wasserstein perturbation of size $\\varepsilon$. We first identify the asymptotic complexity of robust decision-making in the $\\varepsilon \\to 0$ limit, characterized by a problem-specific condition number $κ$. Here, a wide spectrum of simple algorithms, including DRO, achieve the instance-optimal rate of $O(κ\\varepsilon^2)$. For fixed $\\varepsilon > 0$, we prove that DRO still achieves the minimax rate if the problem has bounded residual effective rank. On the other hand, we identify significant failure modes where DRO is provably suboptimal by dimension-dependent factors. Fortunately, we prove that two alternative procedures, minimax regret optimization (MRO) and spectral-norm regularization (SNR), attain the minimax rate. We derive an exact convex reformulation of MRO and an accelerated proximal algorithm for SNR, along with high-probability finite-sample guarantees. We support these theoretical results with numerical experiments separating the performance of MRO and SNR from DRO.",
+      "published": "October 30, 2026",
+      "published_raw": "2026-10-30T17:47:58Z",
+      "updated_raw": "2026-10-30T17:47:58Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.OC"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2610.42109v1",
+      "arxiv_url": "https://arxiv.org/abs/2610.42109v1",
+      "matched_by": [
+        "topic:distributionally robust"
+      ],
+      "added_timestamp": 1793626758,
+      "archived_timestamp": 1795994524
+    },
     {
       "arxiv_id": "2610.41262",
       "title": "Instrumental Transfer Learning for Solution Operators",
