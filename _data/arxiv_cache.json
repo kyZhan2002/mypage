@@ -1,5 +1,5 @@
 {
-  "last_fetch_timestamp": 1795906707,
+  "last_fetch_timestamp": 1795962220,
   "papers": [
     {
       "arxiv_id": "2611.33592",
@@ -475,52 +475,6 @@
       "arxiv_url": "https://arxiv.org/abs/2610.42109v1",
       "matched_by": [
         "topic:distributionally robust"
-      ],
-      "added_timestamp": 1793626758
-    },
-    {
-      "arxiv_id": "2610.41262",
-      "title": "Instrumental Transfer Learning for Solution Operators",
-      "authors": [
-        "Tongyu Li",
-        "Zhuoyuan Li",
-        "Ruoxu Tan"
-      ],
-      "abstract": "Data-driven learning for the solution operator of a differential equation has broad scientific importance, but observations from a target system are often scarce and costly to collect. Related source systems may provide abundant observations under similar physical conditions, whereas even small changes in the governing equation can induce complex changes in the solution operator, making naive data pooling ineffective. We propose a structured transfer learning method that accounts for unknown sparse differences in the governing equations from a known library of candidate terms. Using the resolvent identity and a whitened instrumental variable approach, we construct unbiased source estimating equations for the target operator. Building on these equations, we develop a three-stage estimator that consists of a target-only ridge pilot, source-wise sparse calibration, and a projected refit designed to remove the leading calibration error inherited from the pilot. An iterative recalibration scheme further reduces the remaining error. We establish non-asymptotic prediction bounds showing when transfer achieves the pooled all-source rate, together with minimax lower bounds that characterize both rate optimality and fundamental identifiability limits under common shifts. Simulations and an electronic band-pass filter application demonstrate clear gains over target-only learning, naive pooling and existing transfer methods.",
-      "published": "October 30, 2026",
-      "published_raw": "2026-10-30T05:10:18Z",
-      "updated_raw": "2026-10-30T05:10:18Z",
-      "categories": [
-        "stat.ME",
-        "stat.ML"
-      ],
-      "primary_category": "stat.ME",
-      "pdf_link": "https://arxiv.org/pdf/2610.41262v1",
-      "arxiv_url": "https://arxiv.org/abs/2610.41262v1",
-      "matched_by": [
-        "topic:transfer learning"
-      ],
-      "added_timestamp": 1793626758
-    },
-    {
-      "arxiv_id": "2610.41230",
-      "title": "Source projection for calibrated transfer learning in survival prediction",
-      "authors": [
-        "Fangzhou Cao",
-        "Ting Tian"
-      ],
-      "abstract": "Transfer learning can improve survival prediction in cohorts with few events. An external model may capture useful covariate associations yet systematically overestimate or underestimate risk in the target population, creating a need for selective borrowing. We propose Source Projection Transfer (SPT) for fixed-horizon prediction with a target generalized additive model. SPT requires only source predictions at target covariates, supporting generalized additive, Cox and neural-network source models without individual-level source data. It projects source log-odds scores onto the target basis and borrows through two separately adapted channels: a projection-centered penalty transfers effect shapes, while intercept-recalibrated soft labels inform probabilities at the target risk level. Under local asymptotics, projection avoids the strictly positive risk cost of estimating an uninformative additional source direction. Each channel asymptotically switches off under its corresponding persistent-mismatch condition. In log-logistic and Weibull simulations with covariate shift, SPT improves mean Brier score and discrimination over target-only modeling in all 24 setting-distribution-horizon combinations. Matched comparisons show improvements over borrowing through source probabilities alone across settings, and over borrowing the complete source score under structural mismatch. In UK Biobank-to-SPRINT mortality prediction among standard-treatment participants with reduced kidney function, SPT improves mean discrimination at 24, 30 and 36 months, with Brier improvements at 24 and 36 months. SPT enables flexible source learners to inform a parsimonious target model while adapting to differences between populations.",
-      "published": "October 30, 2026",
-      "published_raw": "2026-10-30T04:07:55Z",
-      "updated_raw": "2026-10-30T04:07:55Z",
-      "categories": [
-        "stat.ME"
-      ],
-      "primary_category": "stat.ME",
-      "pdf_link": "https://arxiv.org/pdf/2610.41230v1",
-      "arxiv_url": "https://arxiv.org/abs/2610.41230v1",
-      "matched_by": [
-        "topic:transfer learning"
       ],
       "added_timestamp": 1793626758
     }
