@@ -1,6 +1,34 @@
 {
-  "last_updated": 1795994524,
+  "last_updated": 1796058461,
   "papers": [
+    {
+      "arxiv_id": "2611.00986",
+      "title": "HALO: Hierarchical Evidence Selection and Reinforcement Learning for Allocating Budgeted Label Optimization from Longitudinal Clinical Records",
+      "authors": [
+        "Huaiyuan Ying",
+        "Feiqing Huang",
+        "Ryumei Nakada",
+        "Katherine P. Liao",
+        "Tianxi Cai"
+      ],
+      "abstract": "Learning from extensive longitudinal clinical records--spanning repeated encounters, evolving conditions, and heterogeneous documentation--under a finite labeling budget requires solving two coupled problems: deciding what evidence to keep and deciding which patients deserve higher-fidelity labels. Prior work on active learning and multi-fidelity label acquisition mainly addresses the second problem, while treating the evidence presented to the acquisition policy as fixed. We present HALO, a Hierarchical Evidence Selection and Reinforcement Learning pipeline for Allocating Budgeted Label Optimization from Longitudinal Clinical Records. This framework jointly learns what to read and what label source to acquire under budget. HALO first selects informative evidence from longitudinal records and then uses a budget-aware policy to allocate free-, silver-, and gold-fidelity label sources. For frozen policies, our theory characterizes asymmetric acquired-label channels and gives a budget-constrained finite-sample gold-risk bound for a common downstream logistic model. In a heart-failure case study, HALO attained the highest MedAlign acquired-label F1 at six of eight target budgets. A downstream classifier trained on HALO-acquired labels attained the highest external MGB F1 at budgets 15-60 and remained within 0.01 of the best comparator at budgets 75-120.",
+      "published": "October 31, 2026",
+      "published_raw": "2026-10-31T14:24:20Z",
+      "updated_raw": "2026-10-31T14:24:20Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "primary_category": "cs.CL",
+      "pdf_link": "https://arxiv.org/pdf/2611.00986v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.00986v1",
+      "matched_by": [
+        "author:Tianxi Cai"
+      ],
+      "added_timestamp": 1793710381,
+      "archived_timestamp": 1796058461
+    },
     {
       "arxiv_id": "2611.00438",
       "title": "Statistical Inference under Performativity: From Policy Feedback to Self-Evolving Systems",

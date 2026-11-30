@@ -1,6 +1,28 @@
 {
-  "last_fetch_timestamp": 1795994524,
+  "last_fetch_timestamp": 1796058461,
   "papers": [
+    {
+      "arxiv_id": "2611.36343",
+      "title": "Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes",
+      "authors": [
+        "Ba-Hien Tran"
+      ],
+      "abstract": "Sharpness-Aware Minimization (SAM) improves generalization in deep learning with continuous weights. However, applying it to binary neural networks through latent-weight heuristics suffers from a geometric mismatch: continuous perturbations do not faithfully probe the discrete loss landscape on $\\{-1,+1\\}^n$. We introduce Hamming-SAM, the first sharpness-aware optimizer that operates natively on the Boolean hypercube. It replaces the Euclidean $\\ell_p$-ball with a $k$-bit Hamming ball and solves the resulting discrete min-max problem by greedy ascent followed by sharpness-aware bit-flip descent. The objective is theoretically justified through the lens of PAC-Bayes, compression, and distributionally robust optimization. We prove an approximation guarantee for the ascent step and a finite-time convergence bound for the descent. Both are governed by the discrete interaction Hessian, the classical second-order derivative of pseudo-Boolean analysis, which serves as the unifying quantity connecting ascent quality to convergence rate. We further connect discrete flatness to Forman-Ricci curvature and algorithmic complexity. Experiments on a wide range of models and datasets demonstrate consistent improvements in in-distribution accuracy and out-of-distribution robustness over standard binary training and latent-space SAM baselines.",
+      "published": "November 26, 2026",
+      "published_raw": "2026-11-26T16:24:13Z",
+      "updated_raw": "2026-11-26T16:24:13Z",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "primary_category": "cs.LG",
+      "pdf_link": "https://arxiv.org/pdf/2611.36343v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.36343v1",
+      "matched_by": [
+        "topic:distributionally robust"
+      ],
+      "added_timestamp": 1796058461
+    },
     {
       "arxiv_id": "2611.33592",
       "title": "Improved Sample Complexity of Robust Reinforcement Learning with KL Uncertainty Sets",
@@ -399,33 +421,6 @@
         "author:Tracy Ke"
       ],
       "added_timestamp": 1793970129
-    },
-    {
-      "arxiv_id": "2611.00986",
-      "title": "HALO: Hierarchical Evidence Selection and Reinforcement Learning for Allocating Budgeted Label Optimization from Longitudinal Clinical Records",
-      "authors": [
-        "Huaiyuan Ying",
-        "Feiqing Huang",
-        "Ryumei Nakada",
-        "Katherine P. Liao",
-        "Tianxi Cai"
-      ],
-      "abstract": "Learning from extensive longitudinal clinical records--spanning repeated encounters, evolving conditions, and heterogeneous documentation--under a finite labeling budget requires solving two coupled problems: deciding what evidence to keep and deciding which patients deserve higher-fidelity labels. Prior work on active learning and multi-fidelity label acquisition mainly addresses the second problem, while treating the evidence presented to the acquisition policy as fixed. We present HALO, a Hierarchical Evidence Selection and Reinforcement Learning pipeline for Allocating Budgeted Label Optimization from Longitudinal Clinical Records. This framework jointly learns what to read and what label source to acquire under budget. HALO first selects informative evidence from longitudinal records and then uses a budget-aware policy to allocate free-, silver-, and gold-fidelity label sources. For frozen policies, our theory characterizes asymmetric acquired-label channels and gives a budget-constrained finite-sample gold-risk bound for a common downstream logistic model. In a heart-failure case study, HALO attained the highest MedAlign acquired-label F1 at six of eight target budgets. A downstream classifier trained on HALO-acquired labels attained the highest external MGB F1 at budgets 15-60 and remained within 0.01 of the best comparator at budgets 75-120.",
-      "published": "October 31, 2026",
-      "published_raw": "2026-10-31T14:24:20Z",
-      "updated_raw": "2026-10-31T14:24:20Z",
-      "categories": [
-        "cs.CL",
-        "cs.LG",
-        "stat.ML"
-      ],
-      "primary_category": "cs.CL",
-      "pdf_link": "https://arxiv.org/pdf/2611.00986v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.00986v1",
-      "matched_by": [
-        "author:Tianxi Cai"
-      ],
-      "added_timestamp": 1793710381
     }
   ]
 }
