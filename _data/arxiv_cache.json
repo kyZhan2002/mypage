@@ -1,6 +1,30 @@
 {
-  "last_fetch_timestamp": 1796708916,
+  "last_fetch_timestamp": 1796748837,
   "papers": [
+    {
+      "arxiv_id": "2612.10590",
+      "title": "Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings",
+      "authors": [
+        "Caixing Wang",
+        "Fan Zhou",
+        "Chao Ying"
+      ],
+      "abstract": "Human pairwise comparisons are central to the reliable evaluation and ranking of candidate systems, such as large language models (LLMs), but are costly to collect at scale. Machine judges, including LLM evaluators and reward models, provide abundant auxiliary comparisons. However, their preferences often differ from human preferences and from one another. We propose an adaptive preference transfer estimator (APTE) under the Bradley--Terry model. APTE exploits a common low-dimensional preference space shared across heterogeneous machine judges to improve human preference estimation. Specifically, we first construct a low-rank pilot estimator of the machine preference matrix and apply a one-step Fisher correction to improve the estimation of the common preference space. We then estimate human preference scores within the learned space and adaptively combine the resulting estimator with a human-only estimator through exponential aggregation. We establish the non-asymptotic risk bounds for APTE that characterize the benefit of transfer in terms of the preference discrepancy and the machine signal strength along human preference directions. We further provide a matching minimax lower bound and show that APTE achieves the optimal rate under suitable conditions without prior knowledge of these two quantities. Moreover, we identify conditions under which the one-step Fisher correction strictly improves the final human estimation risk under an equal machine comparison budget. Simulation studies support our theoretical findings, and an application to LLM ranking demonstrates the benefits of machine comparisons in improving human preference prediction and ranking stability.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T08:20:33Z",
+      "updated_raw": "2026-12-07T08:20:33Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2612.10590v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.10590v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1796748837
+    },
     {
       "arxiv_id": "2612.09977",
       "title": "Transfer Learning for Robust Functional Linear Regression",
