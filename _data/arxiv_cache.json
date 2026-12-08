@@ -1,6 +1,77 @@
 {
-  "last_fetch_timestamp": 1796663719,
+  "last_fetch_timestamp": 1796708916,
   "papers": [
+    {
+      "arxiv_id": "2612.09977",
+      "title": "Transfer Learning for Robust Functional Linear Regression",
+      "authors": [
+        "Jiaya Wu",
+        "Shan Luo",
+        "Jin-Ting Zhang"
+      ],
+      "abstract": "This paper introduces a novel transfer learning framework for robust functional linear regression (FLR) to address challenges posed by outliers, heavy-tailed noise, and small sample sizes in functional data analysis (FDA). Traditional FLR methods, which rely on least-squares estimation, often yield biased or inefficient estimates when model assumptions are violated. To enhance robustness, we integrate adaptive Huber regression with transfer learning, leveraging related source datasets to improve target model estimation. Our approach circumvents the curse of dimensionality by focusing on one-dimensional density estimation for importance weighting. Theoretical and empirical analyses demonstrate the favorable performance of our method in prediction accuracy and robustness across symmetric, asymmetric, and heavy-tailed error distributions.",
+      "published": "December 06, 2026",
+      "published_raw": "2026-12-06T19:55:08Z",
+      "updated_raw": "2026-12-06T19:55:08Z",
+      "categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "primary_category": "cs.LG",
+      "pdf_link": "https://arxiv.org/pdf/2612.09977v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.09977v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1796708916
+    },
+    {
+      "arxiv_id": "2612.09510",
+      "title": "Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach",
+      "authors": [
+        "Jingyi Hu",
+        "Yu Gu"
+      ],
+      "abstract": "Accurate survival prediction is challenging in studies with limited events. Incorporating auxiliary information from related studies or endpoints can improve prediction accuracy, but existing transfer learning methods are often limited by the restrictive assumption of similar source and target survival distributions. To address this limitation, we propose concordance-based survival transfer (CoST), a novel framework that leverages source survival rankings rather than distributional information. CoST incorporates a pairwise weighted hinge penalty into a flexible semiparametric transformation model for the target data, without requiring alignment of source and target models or access to individual-level source data. Efficient computation is achieved via reparameterization and Lagrange multipliers within a simple EM algorithm. We show that CoST can achieve a strictly lower concordance loss than the true-model and target-only benchmarks when source rankings are sufficiently informative and the borrowing strength is appropriately chosen. Extensive simulations and two TCGA applications involving cohort and endpoint transfer demonstrate favorable predictive performance of CoST relative to existing methods. These findings highlight the usefulness of transferring survival rankings even when source and target distributions differ substantially.",
+      "published": "December 06, 2026",
+      "published_raw": "2026-12-06T08:26:14Z",
+      "updated_raw": "2026-12-06T08:26:14Z",
+      "categories": [
+        "stat.ME"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.09510v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.09510v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1796708916
+    },
+    {
+      "arxiv_id": "2612.09308",
+      "title": "Sinkhorn Distributionally Robust Optimization via Schrödinger bridge matching",
+      "authors": [
+        "Xiuyuan Cheng",
+        "Yao Xie"
+      ],
+      "abstract": "Entropy-regularized Wasserstein distributionally robust optimization (DRO), also known as Sinkhorn DRO, minimizes the worst-case expected loss over distributions in a transport neighborhood of a reference law. We propose to use Schrödinger bridge matching to learn the drift of a diffusion that generates samples from the least favorable distribution (LFD). For a fixed loss and quadratic transport cost, the LFD is the terminal marginal of a Schrödinger bridge. Because the terminal marginal is free, the optimal coupling has an explicit conditional endpoint density, and its Brownian-bridge lift is already Markov. As a result, a single population regression on bridge states sampled from this lift recovers the optimal drift, the optimal coupling, and the worst-case marginal. This regression is simulation-free and requires no transport plan, Sinkhorn iterations, or iterative Markovian fitting. An exact time-temperature rescaling represents the optimal drifts for all reward and entropy parameters by a single drift field. We learn this field with one neural network and use the resulting diffusion to generate worst-case samples at new parameter pairs without retraining. To train the network, we pool source-endpoint pairs from all temperatures of a replica-exchange MCMC teacher. When the teacher has not reached equilibrium, we propose an iterative scheme in which the learned diffusion generates endpoints to initialize the next round of conditional MCMC. Under suitable conditions, the population iterates converge to the optimal coupling at an explicit geometric rate in Kullback-Leibler (KL) divergence. We also bound the KL error in the generated coupling and terminal marginal in terms of the student's matching error and the teacher's deviation from equilibrium. We illustrate the single-round method on two- and sixteen-dimensional examples and in the latent space of an image autoencoder.",
+      "published": "December 06, 2026",
+      "published_raw": "2026-12-06T02:07:30Z",
+      "updated_raw": "2026-12-06T02:07:30Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.OC"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2612.09308v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.09308v1",
+      "matched_by": [
+        "topic:distributionally robust"
+      ],
+      "added_timestamp": 1796708916
+    },
     {
       "arxiv_id": "2612.06064",
       "title": "MMD-DRO Bridges Distributional and Contamination Robustness",
@@ -446,58 +517,6 @@
         "topic:transfer learning"
       ],
       "added_timestamp": 1794926394
-    },
-    {
-      "arxiv_id": "2611.11110",
-      "title": "Statopia: A Prover--Library Ecosystem for Automated Formalization and Proof Discovery in Statistics",
-      "authors": [
-        "Ziyuan Chen",
-        "Tong Gan",
-        "Wei Zhang",
-        "Ruofei Fang",
-        "Boyue Tang",
-        "Zhenhua Lin",
-        "Fang Yao"
-      ],
-      "abstract": "Theoretical results in statistics and machine learning rest on long, technically delicate proofs, and fluent arguments generated by large language models are not necessarily correct. Automated formalization makes such arguments mechanically checkable, and automated proving goes further by discovering machine-checked proofs for statements whose proofs are incomplete or missing altogether. Both require reconstructing assumptions from source materials, accessing specialized mathematical infrastructure and managing long proof developments. We present Statopia, an ecosystem that jointly develops Statopia Prover, an independent agent specialized for formalizing and proving results in statistics and machine learning, and Statlib, a Lean~4 library built with the prover and organized for automated use. The prover controls its own execution without relying on external coding agents. It is built for formal proof discovery and checking existing proofs. A natural-language proof, when available, guides its search but is not required: from a statement alone, the prover develops the argument itself and constructs a Lean proof. Its workflow integrates source preparation, statement review, library supported planning and proof construction. Dynamic proof dependency graphs and task groups support parallel, resumable proof development. Statlib's shared definitions and theorem interfaces are organized for retrieval and composition by agents, and its coverage of statistics keeps expanding. Verified results and usage feedback from the prover inform reviewed library updates, so that proof development drives this expansion. A cross-platform application provides an interactive workspace for uploading source files and running tasks locally or in the cloud.",
-      "published": "November 08, 2026",
-      "published_raw": "2026-11-08T03:41:45Z",
-      "updated_raw": "2026-11-08T03:41:45Z",
-      "categories": [
-        "stat.CO",
-        "cs.AI"
-      ],
-      "primary_category": "stat.CO",
-      "pdf_link": "https://arxiv.org/pdf/2611.11110v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.11110v1",
-      "matched_by": [
-        "author:Fang Yao"
-      ],
-      "added_timestamp": 1794319279
-    },
-    {
-      "arxiv_id": "2611.10923",
-      "title": "Prescriptive Learning of Linear Policies with Feasibility Guarantees for Binary Decision-Making",
-      "authors": [
-        "Farzaneh Pourahmadi",
-        "Trine Krogh Boomsma",
-        "Pierre Pinson"
-      ],
-      "abstract": "Binary decision-making under uncertainty arises across a wide range of applications, including energy systems scheduling, transportation, and workforce planning. While machine learning has been increasingly applied to accelerate or replace mixed-integer solvers in such settings, existing approaches rely on predictive learning, training models to reproduce optimal decisions from labeled data, which lacks knowledge of counterfactual outcomes and provides no guarantees that the resulting decisions will be feasible. This limitation is further compounded under distributional shift, where policies trained on historical data may produce systematically infeasible decisions. We propose a prescriptive learning framework for binary decision-making that addresses both limitations. Rather than predicting optimal labels, the framework jointly optimizes over linear decision policies and feasible assignments across all training scenarios, allowing feasible alternatives and their operational performance to be considered directly during training. We further extend the framework to a distributionally robust chance-constrained formulation using a Wasserstein ambiguity set, which enforces feasibility with a prescribed probability under the worst-case distribution in the ambiguity set and enables a tunable trade-off between robustness and solution quality. We demonstrate the framework on two case studies, namely a unit commitment problem and a staff allocation problem. Out-of-sample experiments under test distributions that either match or differ from the training distribution show that the robust model is more conservative when the two distributions coincide, while under distributional shift it substantially reduces unmet demand and lowers total cost by up to 76.5% relative to classical predictive learning.",
-      "published": "November 07, 2026",
-      "published_raw": "2026-11-07T19:26:33Z",
-      "updated_raw": "2026-11-07T19:26:33Z",
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "primary_category": "cs.LG",
-      "pdf_link": "https://arxiv.org/pdf/2611.10923v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.10923v1",
-      "matched_by": [
-        "topic:distributionally robust"
-      ],
-      "added_timestamp": 1794319279
     }
   ]
 }
