@@ -1,6 +1,95 @@
 {
-  "last_fetch_timestamp": 1796748837,
+  "last_fetch_timestamp": 1796784940,
   "papers": [
+    {
+      "arxiv_id": "2612.12296",
+      "title": "Transfer Learning for Singular Subspace Estimation: Minimax Optimality and Principal-Angle Penalization",
+      "authors": [
+        "Zhengchi Ma",
+        "Chenyin Gao",
+        "Rong Ma",
+        "Rui Duan"
+      ],
+      "abstract": "Transfer learning can improve statistical estimation when target data are limited or signals are weak by borrowing information from related sources. For singular subspace estimation from noisy low-rank matrices, principal-angle penalization estimates the target subspace using the leading eigenvectors of the target Gram matrix plus a weighted projection onto the estimated source subspace. Variants of this strategy are widely used in transfer and multi-task PCA, spectral clustering, and data integration, yet its statistical properties remain poorly understood. We develop a theoretical foundation for this framework, which we call penalization-based transfer SVD (PT-SVD). We establish non-asymptotic error bounds that characterize the impact of signal strength, source--target discrepancy, dimensionality, and heterogeneous noise, identify the order of the optimal penalty level, and characterize when transfer provably improves upon target-only estimation. We further derive a minimax lower bound for subspace transfer learning and show that, under suitable conditions, the optimally tuned PT-SVD is minimax optimal. A comparative analysis with Average-SVD and Stack-SVD reveals regimes in which these fixed-weight integration methods are inconsistent or rate-suboptimal, whereas PT-SVD remains consistent or rate-optimal. In addition, we propose a data-driven tuning procedure based on bi-cross-validation with theoretical guarantees, and extend the theory to multi-source transfer learning through two source-aggregation strategies. Simulation studies and an application to large electronic health records data corroborate the theory.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T01:29:23Z",
+      "updated_raw": "2026-12-08T01:29:23Z",
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "stat.ML"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.12296v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.12296v1",
+      "matched_by": [
+        "topic:transfer learning",
+        "author:Rui Duan"
+      ],
+      "added_timestamp": 1796784940
+    },
+    {
+      "arxiv_id": "2612.12290",
+      "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
+      "authors": [
+        "Xiang Li",
+        "Garrett Wen",
+        "Xiaohong Chen",
+        "Qi Long",
+        "Jiayu Bai",
+        "Arzav Jain",
+        "Florent Joly",
+        "Mike Lam",
+        "Victor Snyder-Graf",
+        "Qingquan Song",
+        "Minglei Zhu",
+        "Weijie Su"
+      ],
+      "abstract": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and diversity. We introduce textGrain, an unbiased watermarking method that balances detection power and generation diversity through a continuously adjustable budget for entropy reduction. The method is entropy-calibrated by specifying the allowable entropy reduction at each token position as a fraction of the original next-token sampling entropy. We formulate watermarking as entropy-regularized optimal transport where the regularizer is the reduction in sampling entropy, which equals the mutual information between the sampled token and keyed pseudorandomness. This formulation directly connects the watermark signal used for detection to the reduction in sampling randomness. To reduce computational cost, we develop a construction based on vocabulary blocks and integrate it with speculative sampling. Our experiments demonstrate competitive trade-offs between detection power and generation diversity across a range of settings.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T01:25:04Z",
+      "updated_raw": "2026-12-08T01:25:04Z",
+      "categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "primary_category": "cs.CL",
+      "pdf_link": "https://arxiv.org/pdf/2612.12290v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.12290v1",
+      "matched_by": [
+        "author:Weijie Su"
+      ],
+      "added_timestamp": 1796784940
+    },
+    {
+      "arxiv_id": "2612.12217",
+      "title": "Semiparametric Transfer Learning for Estimation and Inference in Cox Models",
+      "authors": [
+        "Sijie Zheng",
+        "Yuxi Song",
+        "Jeffrey Chiang",
+        "Jin Zhou",
+        "Hua Zhou",
+        "Gang Li"
+      ],
+      "abstract": "Transfer learning can improve estimation and inference for a target population by borrowing information from heterogeneous source populations. However, applying this approach to Cox proportional hazards models with continuous-time right-censored data presents challenges, including inefficient transfer of baseline-hazard information across event-time grids, limited theoretical guarantees, and difficulties in privacy-preserving federated implementation. We develop a semiparametric transfer learning framework for Cox regression that jointly borrows regression and baseline hazard information while accommodating source-target heterogeneity. A common sieve representation aligns baseline-hazard parameters across populations, while the additive structure of the sieve-based likelihood facilitates federated computation without global risk-set calculations. We establish convergence rates for estimators of the target regression coefficients and cumulative baseline hazard under a growing-dimensional sieve. We further develop transfer-assisted one-step inference that addresses regularization bias and accommodates nonsparse sieve coefficients, establishing asymptotic theory and valid pointwise and simultaneous inference for the target regression coefficients, cumulative baseline hazard, and conditional survival function. Simulations and a multi-cohort immunotherapy application demonstrate improved estimation accuracy and inferential precision over target-only and competing transfer learning methods, particularly for small target samples and cumulative baseline hazards at later follow-up times.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T23:44:34Z",
+      "updated_raw": "2026-12-07T23:44:34Z",
+      "categories": [
+        "math.ST"
+      ],
+      "primary_category": "math.ST",
+      "pdf_link": "https://arxiv.org/pdf/2612.12217v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.12217v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1796784940
+    },
     {
       "arxiv_id": "2612.10590",
       "title": "Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings",
