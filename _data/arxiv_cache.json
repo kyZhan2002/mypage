@@ -1,6 +1,31 @@
 {
-  "last_fetch_timestamp": 1796843230,
+  "last_fetch_timestamp": 1796886562,
   "papers": [
+    {
+      "arxiv_id": "2612.14326",
+      "title": "Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning",
+      "authors": [
+        "Zirui Wang",
+        "Zijian Guo",
+        "Tianying Wang",
+        "Molei Liu"
+      ],
+      "abstract": "We study multi-source unsupervised domain adaptation with labeled source data and unlabeled target data. Standard approaches rely on transferability of the conditional outcome distribution given the observed covariates. This assumption may fail when unmeasured outcome-relevant covariates induce latent shifts between source and target populations. We formulate this uncertainty through source-specific distributional ambiguity sets governed by divergence budgets. We propose alignment-guided distributionally robust learning (AG-DRoL), which maps each ambiguity set into a set of plausible target predictive moments and intersects these moment sets to combine complementary source restrictions. The resulting DRO problem selects a predictor that maximizes its worst-case reward over the aligned set. Under joint compatibility, alignment contains the true target moment and yields an optimized robust lower bound no smaller than any single-source bound. We develop estimation procedures using orthogonal correction and cross-fitting, with extensions to continuously indexed sources and kernel ridge regression. Under stated regularity conditions, we establish consistency for the constrained estimators. Simulations demonstrate reduced moment uncertainty and improved prediction performance of our method under admissible latent shifts. In our case study on National Health and Nutrition Examination Survey data collected from different study cycles, our method shows competitive average performance and strong performance in the least favorable target cycle compared to existing methods.",
+      "published": "December 09, 2026",
+      "published_raw": "2026-12-09T04:46:37Z",
+      "updated_raw": "2026-12-09T04:46:37Z",
+      "categories": [
+        "stat.ME"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.14326v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14326v1",
+      "matched_by": [
+        "topic:distributionally robust",
+        "author:Molei Liu"
+      ],
+      "added_timestamp": 1796886562
+    },
     {
       "arxiv_id": "2612.13502",
       "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
