@@ -1,6 +1,54 @@
 {
-  "last_fetch_timestamp": 1796936429,
+  "last_fetch_timestamp": 1796978463,
   "papers": [
+    {
+      "arxiv_id": "2612.17093",
+      "title": "Cost-Aware Distributionally Robust Optimization",
+      "authors": [
+        "Mathijs Schuurmans",
+        "Panagiotis Patrinos"
+      ],
+      "abstract": "Distributionally robust optimization is a powerful framework to provide out-of-sample guarantees for data-driven decision making. However, using traditional ambiguity sets, it is overly conservative in practice. This forces practitioners to hand-tune the ambiguity set, voiding the statistical guarantees. Cost-aware distributionally robust optimization (CADRO) aims to address this by calibrating its ambiguity sets based on the cost function rather than the underlying (potentially high-dimensional) random variable. In this work, we extend the original CADRO formulation beyond finitely supported distributions and propose an improved ambiguity set based on first-order stochastic dominance. We provide distribution-free calibration procedures that ensure the optimized robust objective upper-bounds the out-of-sample expected loss with prescribed finite-sample confidence. We show that the worst-case expectation reduces exactly to a weighted sum of worst-case losses over nested sublevel sets of a reference loss and provide exact reformulations for common convex special cases. We illustrate the approach on several numerical experiments.",
+      "published": "December 10, 2026",
+      "published_raw": "2026-12-10T16:57:37Z",
+      "updated_raw": "2026-12-10T16:57:37Z",
+      "categories": [
+        "math.OC",
+        "stat.ML"
+      ],
+      "primary_category": "math.OC",
+      "pdf_link": "https://arxiv.org/pdf/2612.17093v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.17093v1",
+      "matched_by": [
+        "topic:distributionally robust"
+      ],
+      "added_timestamp": 1796978463
+    },
+    {
+      "arxiv_id": "2612.16136",
+      "title": "Adaptive Transfer Learning for Generalized Latent Factor Models",
+      "authors": [
+        "Yuqi Gu",
+        "Zhongyuan Lyu",
+        "Kaizheng Wang"
+      ],
+      "abstract": "Auxiliary measurements on the same units can substantially improve latent factor estimation, but their usefulness depends on the unknown degree of similarity between the underlying latent structures. Complete pooling can introduce substantial bias when the latent factors differ, whereas separate estimation may sacrifice valuable information. We develop an adaptive transfer learning framework for generalized latent factor models, allowing the target and source views to differ in observation dimensions, loading structures, distribution families, and signal strengths. A row-wise fusion penalty on paired latent factors induces a regularization path from target-only estimation to complete pooling. We develop a bootstrap-calibrated Goldenshluger-Lepski procedure to select the pooling strength by balancing transfer bias against variance reduction, including a score bootstrap based on local quadratic approximations for non-Gaussian likelihoods. We establish nonasymptotic oracle inequalities that explicitly account for loading estimation error and characterize the interplay between factor discrepancy and relative signal strengths. Under suitable conditions, the adaptive estimator attains the complete-pooling rate when the latent factors coincide, even when the source dimension far exceeds the target dimension, while preserving the target-only convergence rate under factor discrepancy. Simulation studies and applications to large language model ability estimation and macroeconomic data imputation demonstrate the benefits of adaptive information borrowing.",
+      "published": "December 10, 2026",
+      "published_raw": "2026-12-10T05:08:12Z",
+      "updated_raw": "2026-12-10T05:08:12Z",
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "stat.ML"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.16136v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.16136v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1796978463
+    },
     {
       "arxiv_id": "2612.14326",
       "title": "Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning",
@@ -632,29 +680,6 @@
         "topic:distributionally robust"
       ],
       "added_timestamp": 1794836868
-    },
-    {
-      "arxiv_id": "2611.15150",
-      "title": "Knowledge Transfer for Conditional Flow Matching: Frozen Estimation and Adaptation",
-      "authors": [
-        "Yian Huang",
-        "Jian Huang"
-      ],
-      "abstract": "Conditional generative modeling with limited target data can benefit from representations learned in a related source population. We develop a transfer learning framework for conditional flow matching that accommodates distinct source and target response distributions and dimensions. Two procedures exploit a representation learned from source data: TFM-Freeze estimates a target velocity head with the representation fixed, whereas TFM-Adapt jointly learns the head and a representation adaptation under a functional anchoring penalty. For explicit neural network classes, we establish bounds on conditional squared Wasserstein risk that account for source estimation, target fitting, representation mismatch, and numerical integration. When the source representation admits a smooth correction, adaptation replaces the frozen mismatch contribution by the cost of learning the correction and a controllable regularization bias. An information lower bound identifies regimes in which adaptation attains a strictly faster conditional squared Wasserstein risk rate than any generator restricted to the frozen context information. We also develop independent validation procedure for selecting among fitted conditional generators. We show that the selection procedure satisfies an oracle inequality, and the switching rule guarantees, with high probability, no increase in conditional energy risk relative to a target-only generator. Simulations and real data applications illustrate the gains from our proposed methods and the effectiveness of target validation in guarding against negative transfer.",
-      "published": "November 11, 2026",
-      "published_raw": "2026-11-11T07:43:31Z",
-      "updated_raw": "2026-11-11T07:43:31Z",
-      "categories": [
-        "cs.LG",
-        "stat.ME"
-      ],
-      "primary_category": "cs.LG",
-      "pdf_link": "https://arxiv.org/pdf/2611.15150v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.15150v1",
-      "matched_by": [
-        "topic:transfer learning"
-      ],
-      "added_timestamp": 1794575630
     }
   ]
 }
