@@ -1,6 +1,31 @@
 {
-  "last_updated": 1797384139,
+  "last_updated": 1797408611,
   "papers": [
+    {
+      "arxiv_id": "2611.20411",
+      "title": "High-dimensional transfer learning with unaligned ordinal responses",
+      "authors": [
+        "Ruopei Fu",
+        "Ying Yang"
+      ],
+      "abstract": "In this work, we study high-dimensional transfer learning with unaligned ordinal responses, allowing different domain-specific regression coefficients, cumulative links and thresholds. We develop the sample-split and full-target algorithms that pool source and target likelihoods and then estimate a target correction. Under suitable conditions, our algorithms achieve minimax-optimal rates for parameter estimation and excess risk. Simulations favor the full-target algorithm over the sample-split algorithm for finite-sample estimation and prediction. An application to a medical dataset further demonstrates the predictive gains of our full-target algorithm over the target-only and pooled baselines when transferring information from the five-category source data to binary hospital mortality.",
+      "published": "November 16, 2026",
+      "published_raw": "2026-11-16T02:18:44Z",
+      "updated_raw": "2026-11-16T02:18:44Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2611.20411v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.20411v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1794926394,
+      "archived_timestamp": 1797408611
+    },
     {
       "arxiv_id": "2611.18970",
       "title": "A Distributionally Robust Framework for Safe and Generalizable Utilization of Surrogate Markers",

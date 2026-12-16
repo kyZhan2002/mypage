@@ -1,6 +1,81 @@
 {
-  "last_fetch_timestamp": 1797384139,
+  "last_fetch_timestamp": 1797408611,
   "papers": [
+    {
+      "arxiv_id": "2612.24739",
+      "title": "STAIR: Multiple Testing via Screening, Transferring, and Aggregating Inverse Regression Estimators",
+      "authors": [
+        "Jiachen Sun",
+        "Yin Xia"
+      ],
+      "abstract": "We study transfer learning for multiple testing of regression coefficients in high-dimensional linear models. By incorporating additional samples from related source domains, transfer learning may improve power in the target domain, but differences in regression coefficients across domains can change the null distributions of the test statistics. To address this challenge, we propose STAIR, a procedure for controlling the false discovery rate (FDR) by Screening, Transferring, and Aggregating Inverse Regression estimators. The method constructs bias-corrected test statistics from covariances between the residuals of the original and inverse regressions to enable valid inference. For each coordinate, it selects source domains and combines their estimators with the target estimator. This inverse regression construction facilitates the analysis of correlations among the test statistics and helps establish FDR control. We show that power improves when the selected source coefficients are close to the target coefficients and aggregation sufficiently reduces the standard error. Finally, we conduct simulations to verify the theoretical results, and apply the procedure to gene expression data from multiple cancer types.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T15:57:24Z",
+      "updated_raw": "2026-12-15T15:57:24Z",
+      "categories": [
+        "stat.ME",
+        "math.ST"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.24739v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.24739v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1797408611
+    },
+    {
+      "arxiv_id": "2612.23709",
+      "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+      "authors": [
+        "Ruibo Song",
+        "Ce Li",
+        "Ethan X. Fang",
+        "Junwei Lu",
+        "Zhuoran Yang",
+        "Dirk Bergemann"
+      ],
+      "abstract": "We propose $\\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys. Unlike Lean provers designed for fixed-statement mathematics with canonical definitions, economic theory relies on prose conventions that shape the underlying model, adapts definitions across papers, and routinely poses open-ended questions. Guided by a strict separation of roles, $\\mathtt{FormalEcon}$ divides statement writing, proving, and independent Lean-backed auditing across specialized large language model agents. Specifically, it records how each formal assumption relates to the source text, checks definition compatibility before reuse, pairs refuted claims with Lean-verified counterexamples and proved companion statements, and routes open-ended questions by question type. Across a graduate microeconomics textbook and four research papers (110 stated results), $\\mathtt{FormalEcon}$ proved 86 results as printed, produced counterexamples under the recorded interpretation with proved companion statements for~22, and left 2 unproved. Working without answer keys, it also answered all 213 formalizable parts of 98 doctoral problems (with 14 parts calling only for discussion). We open-source the resulting audited Lean library (3,883 theorems, 1,296 definitions, and 5,721 assumption-record rows) together with the full $\\mathtt{FormalEcon}$ codebase. These artifacts give economists a reusable, machine-checked foundation to repair proof gaps without altering theorems, test how conclusions respond to changing assumptions, and transfer results across differing model definitions.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T04:26:20Z",
+      "updated_raw": "2026-12-15T04:26:20Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "econ.TH"
+      ],
+      "primary_category": "cs.AI",
+      "pdf_link": "https://arxiv.org/pdf/2612.23709v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.23709v1",
+      "matched_by": [
+        "author:Junwei Lu"
+      ],
+      "added_timestamp": 1797408611
+    },
+    {
+      "arxiv_id": "2612.23673",
+      "title": "Semiparametric Transfer Learning for Competing Risks under Label Shift",
+      "authors": [
+        "Li Jin",
+        "Wen Yu",
+        "Ming Zheng"
+      ],
+      "abstract": "Predicting cause-specific cumulative incidence for newly diagnosed patients plays a central role in prognostic assessment in competing risks. However, shifts in patient populations and clinical practice may change the joint distribution of event time and cause relative to historical cohorts, leading models fitted on source data to yield biased target predictions. We study this problem under label shift, where the event time-cause distribution may differ between source and target populations while the covariate distribution conditional on event time and cause stays invariant. We propose a semiparametric transfer learning framework that models the target cumulative incidence functions through a semiparametric transformation model and leaves the source distribution unspecified, extending the existing parametric approach for a single survival endpoint under label shift to competing risks. A sieve likelihood based training procedure using right-censored source data and target covariates only is developed to estimate the model, requiring no target outcomes and thus remaining applicable under follow-up delays. We establish asymptotic properties of the proposed estimators. Simulations assess finite-sample performance on inference and prediction, and an application to SEER breast cancer data shows improved prediction of breast cancer death and other-cause death among older women.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T03:49:12Z",
+      "updated_raw": "2026-12-15T03:49:12Z",
+      "categories": [
+        "stat.ME"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.23673v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.23673v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1797408611
+    },
     {
       "arxiv_id": "2612.18873",
       "title": "Toward Distributionally Robust Decision-Focused Learning",
@@ -678,30 +753,6 @@
         "topic:distributionally robust"
       ],
       "added_timestamp": 1795098655
-    },
-    {
-      "arxiv_id": "2611.20411",
-      "title": "High-dimensional transfer learning with unaligned ordinal responses",
-      "authors": [
-        "Ruopei Fu",
-        "Ying Yang"
-      ],
-      "abstract": "In this work, we study high-dimensional transfer learning with unaligned ordinal responses, allowing different domain-specific regression coefficients, cumulative links and thresholds. We develop the sample-split and full-target algorithms that pool source and target likelihoods and then estimate a target correction. Under suitable conditions, our algorithms achieve minimax-optimal rates for parameter estimation and excess risk. Simulations favor the full-target algorithm over the sample-split algorithm for finite-sample estimation and prediction. An application to a medical dataset further demonstrates the predictive gains of our full-target algorithm over the target-only and pooled baselines when transferring information from the five-category source data to binary hospital mortality.",
-      "published": "November 16, 2026",
-      "published_raw": "2026-11-16T02:18:44Z",
-      "updated_raw": "2026-11-16T02:18:44Z",
-      "categories": [
-        "stat.ML",
-        "cs.LG",
-        "math.ST"
-      ],
-      "primary_category": "stat.ML",
-      "pdf_link": "https://arxiv.org/pdf/2611.20411v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.20411v1",
-      "matched_by": [
-        "topic:transfer learning"
-      ],
-      "added_timestamp": 1794926394
     }
   ]
 }
