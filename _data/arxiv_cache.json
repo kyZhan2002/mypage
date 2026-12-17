@@ -1,6 +1,52 @@
 {
-  "last_fetch_timestamp": 1797464159,
+  "last_fetch_timestamp": 1797508003,
   "papers": [
+    {
+      "arxiv_id": "2612.25860",
+      "title": "Shared Representation Learning for Contrastive and Ranking Objectives: Population Targets and Minimax-Optimal Transfer",
+      "authors": [
+        "Ryumei Nakada",
+        "Tianxi Cai"
+      ],
+      "abstract": "Contrastive learning has been successful in learning representations by comparing positive and negative samples. In many applications, positive samples also exhibit an order of relevance, which motivates contrastive learning methods that incorporate ranking information. However, ranking information may be available for only a small fraction of the training data, raising the complementary question of whether and how contrastive learning on the remaining data can improve ranking performance. In this paper, we first characterize the population orderings induced by the two objectives and show that they need not agree, even when the two population scores share the same underlying features. Consequently, increasing the amount of contrastive training data alone cannot necessarily eliminate the C-index gap. On the other hand, we show that such data can still be useful for learning the features needed for ranking. Based on this insight, we propose SHared representations for contrastive And Ranking Estimation (SHARE), which learns shared representations with task-specific heads. Under suitable conditions on the shared representations and sample sizes, we show that SHARE achieves a faster C-index convergence rate than ranking-only estimation when ranking data are scarce relative to contrastive data, and further establish its minimax optimality up to logarithmic factors. We examine the benefits of incorporating contrastive training data through synthetic experiments and analyses of association results from the NHGRI-EBI GWAS Catalog and the Million Veteran Program.",
+      "published": "December 16, 2026",
+      "published_raw": "2026-12-16T04:15:07Z",
+      "updated_raw": "2026-12-16T04:15:07Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2612.25860v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.25860v1",
+      "matched_by": [
+        "author:Tianxi Cai"
+      ],
+      "added_timestamp": 1797508003
+    },
+    {
+      "arxiv_id": "2612.25706",
+      "title": "Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models",
+      "authors": [
+        "Jiakun Li",
+        "Steffen Ventz"
+      ],
+      "abstract": "Transfer learning (TL) is a popular technique for leveraging information from auxiliary source studies to improve inference in a target population. However, gains in estimation accuracy do not necessarily translate to improved uncertainty quantification. Moreover, existing high-dimensional TL regression methods typically require separate computational procedures for different outcome models. We propose Spike-and-Slab Transfer Learning (SSTL), a likelihood-agnostic Bayesian TL framework for high-dimensional regression. Using a latent Gaussian representation, we construct flexible discrete spike-and-slab priors and develop a general-purpose Monte Carlo algorithm for posterior inference that converges exponentially fast for a broad range of outcome distributions. Theoretically, we show that under potentially censored outcomes, SSTL achieves faster contraction rates and detects smaller signals than single-study methods when there is at least one informative source study. Furthermore, we establish a Bernstein-von Mises theorem for SSTL that quantifies first-order rate efficiency gains for uncertainty quantification. SSTL consistently outperforms existing approaches across two cancer application studies and multiple simulations covering linear, generalized linear, survival, quantile, and robust regression. An R package implementing SSTL is available at https://github.com/andyljk/SSTL.",
+      "published": "December 16, 2026",
+      "published_raw": "2026-12-16T01:00:34Z",
+      "updated_raw": "2026-12-16T01:00:34Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2612.25706v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.25706v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1797508003
+    },
     {
       "arxiv_id": "2612.24739",
       "title": "STAIR: Multiple Testing via Screening, Transferring, and Aggregating Inverse Regression Estimators",
