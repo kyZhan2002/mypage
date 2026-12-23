@@ -1,5 +1,5 @@
 {
-  "last_fetch_timestamp": 1797978664,
+  "last_fetch_timestamp": 1798028935,
   "papers": [
     {
       "arxiv_id": "2612.29006",
@@ -719,31 +719,6 @@
         "topic:transfer learning"
       ],
       "added_timestamp": 1795621610
-    },
-    {
-      "arxiv_id": "2611.30435",
-      "title": "Tensor Recovery with Heterogeneous Mode Structures",
-      "authors": [
-        "Zhixin Huang",
-        "Ziyuan Chen",
-        "Fang Yao",
-        "Ying Yang"
-      ],
-      "abstract": "Tensor recovery methods often impose a common structural assumption across modes, even when different modes may exhibit distinct forms of regularity. We propose a unified convex framework that treats each mode according to its structure. Smoothly varying modes form an indexing domain and are handled by local kernel weighting, whereas retained modes may receive low-rank, group-sparse, graph-Laplacian, or autoregressive regularization in distinct and potentially overlapping combinations. The framework also covers ordinary tensor recovery without local smoothing. A consensus HM-ADMM algorithm separates the active penalties into tractable proximal and linear-system updates. For the population-quadratic estimator, we derive deterministic oracle inequalities and high-probability bounds under independent trace regression. The bounds disentangle stochastic error, rank and support complexity, smoothing bias, and quadratic mismatch. They also identify when quadratic penalties sharpen the Frobenius-error bound. For regular smooth domains, the theory characterizes the bias-variance trade-off and yields an optimal bandwidth order, with a specialization to uniform tensor completion. Simulations and two applications illustrate the gains from matching regularization to mode-specific structure, especially under severe undersampling.",
-      "published": "November 23, 2026",
-      "published_raw": "2026-11-23T10:29:59Z",
-      "updated_raw": "2026-11-23T10:29:59Z",
-      "categories": [
-        "stat.ML",
-        "stat.ME"
-      ],
-      "primary_category": "stat.ML",
-      "pdf_link": "https://arxiv.org/pdf/2611.30435v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.30435v1",
-      "matched_by": [
-        "author:Fang Yao"
-      ],
-      "added_timestamp": 1795535958
     }
   ]
 }
