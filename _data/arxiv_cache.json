@@ -1,5 +1,5 @@
 {
-  "last_fetch_timestamp": 1798285629,
+  "last_fetch_timestamp": 1798319161,
   "papers": [
     {
       "arxiv_id": "2612.40557",
@@ -700,28 +700,6 @@
         "topic:distributionally robust"
       ],
       "added_timestamp": 1796111730
-    },
-    {
-      "arxiv_id": "2611.36343",
-      "title": "Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes",
-      "authors": [
-        "Ba-Hien Tran"
-      ],
-      "abstract": "Sharpness-Aware Minimization (SAM) improves generalization in deep learning with continuous weights. However, applying it to binary neural networks through latent-weight heuristics suffers from a geometric mismatch: continuous perturbations do not faithfully probe the discrete loss landscape on $\\{-1,+1\\}^n$. We introduce Hamming-SAM, the first sharpness-aware optimizer that operates natively on the Boolean hypercube. It replaces the Euclidean $\\ell_p$-ball with a $k$-bit Hamming ball and solves the resulting discrete min-max problem by greedy ascent followed by sharpness-aware bit-flip descent. The objective is theoretically justified through the lens of PAC-Bayes, compression, and distributionally robust optimization. We prove an approximation guarantee for the ascent step and a finite-time convergence bound for the descent. Both are governed by the discrete interaction Hessian, the classical second-order derivative of pseudo-Boolean analysis, which serves as the unifying quantity connecting ascent quality to convergence rate. We further connect discrete flatness to Forman-Ricci curvature and algorithmic complexity. Experiments on a wide range of models and datasets demonstrate consistent improvements in in-distribution accuracy and out-of-distribution robustness over standard binary training and latent-space SAM baselines.",
-      "published": "November 26, 2026",
-      "published_raw": "2026-11-26T16:24:13Z",
-      "updated_raw": "2026-11-26T16:24:13Z",
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "primary_category": "cs.LG",
-      "pdf_link": "https://arxiv.org/pdf/2611.36343v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.36343v1",
-      "matched_by": [
-        "topic:distributionally robust"
-      ],
-      "added_timestamp": 1796058461
     }
   ]
 }
