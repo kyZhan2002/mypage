@@ -1,6 +1,105 @@
 {
-  "last_fetch_timestamp": 1798507059,
+  "last_fetch_timestamp": 1798551787,
   "papers": [
+    {
+      "arxiv_id": "2612.44935",
+      "title": "Quantum Potential Outcomes: Identification and Inference",
+      "authors": [
+        "Guoyu Zhang",
+        "Zhenhua Lin",
+        "Fang Yao"
+      ],
+      "abstract": "Bell's theorem exposes a fundamental challenge at the interface of quantum mechanics and statistical causal inference. Within Neyman's counterfactual framework, locality, randomized measurement settings and simultaneous local potential outcomes across alternative measurements together imply Bell's inequality, which quantum experiments violate. The difficulty stems from assuming a joint local representation of outcomes under incompatible measurements. How to formulate potential outcomes and randomization-based inference under the Born rule therefore remains an open question. We address this challenge by developing a quantum potential-outcome framework in which each unit has a fixed potential quantum state under each treatment, and each treatment--measurement pair induces a classical response distribution through the Born rule. This formulation accommodates Bell inequality violations without simultaneous local outcomes while linking distinct measurements through a common quantum state. We establish necessary and sufficient conditions for uniform point identification even when the target observable is unmeasured, characterize boundary identification from quantum-state constraints and derive sharp partial-identification bounds. Extending Neyman's design-based approach to account for both assignment and quantum-measurement randomness, we provide a statistical foundation for causal inference in randomized quantum experiments.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T14:39:28Z",
+      "updated_raw": "2026-12-28T14:39:28Z",
+      "categories": [
+        "math.ST"
+      ],
+      "primary_category": "math.ST",
+      "pdf_link": "https://arxiv.org/pdf/2612.44935v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.44935v1",
+      "matched_by": [
+        "author:Fang Yao"
+      ],
+      "added_timestamp": 1798551786
+    },
+    {
+      "arxiv_id": "2612.42931",
+      "title": "Distributionally robust Kalman filter under adapted Wasserstein ambiguity",
+      "authors": [
+        "Beatrice Acciaio",
+        "Songyan Hou",
+        "Elias Kolleck"
+      ],
+      "abstract": "We develop a distributionally robust Kalman filter with uncertainty in the joint law of the state and measurement noises over the full horizon. The ambiguity set is an adapted Wasserstein-$2$ ball around a nondegenerate Gaussian nominal law, restricted to laws that satisfy an affine conditional moment structure and preserve the nominal mean and conditional-mean coefficients. These laws may be non-Gaussian and differ in their conditional covariances. We derive a tractable decomposition of the adapted Bures-Wasserstein distance in terms of conditional covariances. Using an adapted Gelbrich bound, we show that moment-matched Gaussian counterparts remain admissible. We establish strong minimax duality and prove the existence of a saddle point with an affine estimator and a Gaussian least-favorable law. We characterize the unique robust estimator through the unique least-favorable covariance, and derive an equivalent semidefinite program (SDP). Finally, we implement the SDP with $O(τ^{3.5}\\log(τ))$ computational complexity in the horizon $τ$, under suitable conditions.",
+      "published": "December 26, 2026",
+      "published_raw": "2026-12-26T16:56:39Z",
+      "updated_raw": "2026-12-26T16:56:39Z",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "primary_category": "math.ST",
+      "pdf_link": "https://arxiv.org/pdf/2612.42931v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.42931v1",
+      "matched_by": [
+        "topic:distributionally robust"
+      ],
+      "added_timestamp": 1798551786
+    },
+    {
+      "arxiv_id": "2612.42739",
+      "title": "Multi-Source Transfer Learning via Selective Latent Graph Fusion",
+      "authors": [
+        "Xin Chen",
+        "Jason Klusowski",
+        "Mladen Kolar",
+        "Qiang Sun"
+      ],
+      "abstract": "Multi-source transfer can improve estimation from a small target sample, provided one selects informative sources and limits harmful influence. We develop selective latent graph fusion, which jointly fits task parameters and a latent buffer while selecting which source fusion edges to retain. Whereas direct target-hub fusion allows harmful-source effects to accumulate at the target, routing sources through a data-free latent buffer protects the target via a single edge that bounds displacement from the target-only fit. To further select contributing sources, we introduce a dropout objective that charges a cost for each deleted source edge and constrains the buffer to a neighborhood of the target-only estimate. Compatible sources share the buffer without paying dropout costs, so source agreement guides selection. Under good-source alignment and bad-source separation, every global minimizer recovers the informative sources and returns their pooled fit with the target. A constructed example shows why agreement matters: dropout attains the informative pooling rate, whereas specified target-centered distance screens followed by pooling remain limited by target noise. Synthetic experiments and two real-data studies demonstrate how our method improves target estimation over other competing methods.",
+      "published": "December 26, 2026",
+      "published_raw": "2026-12-26T11:32:22Z",
+      "updated_raw": "2026-12-26T11:32:22Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2612.42739v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.42739v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1798551786
+    },
+    {
+      "arxiv_id": "2612.42104",
+      "title": "SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets",
+      "authors": [
+        "Chenyu Bi",
+        "Yun Wang",
+        "Xiaowen Xie",
+        "Molei Liu"
+      ],
+      "abstract": "Protein engineering often requires optimizing a common mutational library against multiple interaction partners, but experimentally mapping a complete interaction landscape for every new partner is costly. Existing landscapes from related partners offer valuable prior knowledge, yet transferring this knowledge is challenging because shared mutational trends coexist with partner-specific effects. We introduce SPIN-BO, a source-guided Bayesian optimization framework for discovering high-response variants against a new interaction partner under a limited target-assay budget. SPIN-BO reuses previous interaction landscapes through two complementary transfer mechanisms. First, an adaptively calibrated source-response mean uses sparse target assays to learn how the source profiles should be weighted and combined for the new partner. Second, a source-supervised protein-pair representation, learned from pretrained protein language model embeddings, defines the geometry of a target-specific Gaussian-process residual, enabling sparse target measurements to generalize across the mutant library while capturing target-specific structure not explained by transferred source patterns. As target assays accumulate, SPIN-BO continually recalibrates how source landscapes contribute to prediction, updates predictive uncertainty, and selects the next variants to test. Controlled semi-synthetic experiments show that response-level and representation-level transfer provide complementary benefits across different source--target relationships. Across 54 retrospective discovery tasks from the human bZIP interaction network, SPIN-BO achieves a mean optimum-success rate of 95.0% at 200 target assays, compared with 73.3% for target-only Bayesian optimization, and outperforms all three adapted source-aware transfer-BO baselines across all four discovery metrics.",
+      "published": "December 25, 2026",
+      "published_raw": "2026-12-25T12:36:25Z",
+      "updated_raw": "2026-12-25T12:36:25Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "primary_category": "stat.ML",
+      "pdf_link": "https://arxiv.org/pdf/2612.42104v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.42104v1",
+      "matched_by": [
+        "author:Molei Liu"
+      ],
+      "added_timestamp": 1798551786
+    },
     {
       "arxiv_id": "2612.40557",
       "title": "Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models",
