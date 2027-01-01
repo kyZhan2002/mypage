@@ -1,6 +1,52 @@
 {
-  "last_fetch_timestamp": 1798757526,
+  "last_fetch_timestamp": 1798811292,
   "papers": [
+    {
+      "arxiv_id": "2612.49758",
+      "title": "Risk and ambiguity in linear credibility",
+      "authors": [
+        "Christopher Bier-Wong"
+      ],
+      "abstract": "In classical linear credibility, one combines two predictors of a policyholder's future risk premium: the collective premium and the individual claim average. In practice, however, the collective premium can be misspecified, historical claims can be affected by social inflation, and reporting or censoring mechanisms can cause dependence between the errors of both predictors. Because these sources of error are difficult to quantify directly, insurance portfolios face model ambiguity alongside the underlying risk. In this paper, we develop a distributionally robust credibility framework in the Bühlmann--Straub model to examine how ambiguity alters the weight placed on past claims. We show that ambiguity about the collective premium increases credibility, ambiguity about individual claims lowers it, and dependence uncertainty between their errors pushes credibility toward zero or one. Under Wasserstein ambiguity, the effective exposure of unusually large years is capped, and older periods are discounted to zero under nonstationary ambiguity. Under $f$-divergence ambiguity, classical exposure proportions remain optimal for exponential dispersion families, and higher moments determine whether credibility rises or falls.",
+      "published": "December 31, 2026",
+      "published_raw": "2026-12-31T04:22:01Z",
+      "updated_raw": "2026-12-31T04:22:01Z",
+      "categories": [
+        "q-fin.RM",
+        "stat.AP"
+      ],
+      "primary_category": "q-fin.RM",
+      "pdf_link": "https://arxiv.org/pdf/2612.49758v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.49758v1",
+      "matched_by": [
+        "topic:distributionally robust"
+      ],
+      "added_timestamp": 1798811292
+    },
+    {
+      "arxiv_id": "2612.49744",
+      "title": "Optimal model averaging under transfer learning for partial functional linear models",
+      "authors": [
+        "Xing Zhang",
+        "Rong Zhu",
+        "Guohua Zou"
+      ],
+      "abstract": "We study target-domain prediction with scalar and functional covariates when auxiliary data are available from multiple heterogeneous source domains. Because functional covariates may admit domain-specific spectral representations, directly transferring complete source-domain fits can be inappropriate. We develop a partial-transfer model averaging method that transfers source-domain parametric information while retaining the target-specific functional component. A K-fold cross-validation criterion is proposed to adaptively regulate knowledge transfer, allowing informative sources to receive higher weights without preliminary source screening. Theoretical analysis accommodates domain-specific functional truncation and establishes the asymptotic optimality under target model misspecification and consistency of the weight estimator for parametrically informative source models under correct specification. Extensive simulations and an empirical analysis of a wine data set demonstrate the superior predictive performance and robustness of the proposed method.",
+      "published": "December 31, 2026",
+      "published_raw": "2026-12-31T04:10:31Z",
+      "updated_raw": "2026-12-31T04:10:31Z",
+      "categories": [
+        "stat.ME",
+        "math.ST"
+      ],
+      "primary_category": "stat.ME",
+      "pdf_link": "https://arxiv.org/pdf/2612.49744v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.49744v1",
+      "matched_by": [
+        "topic:transfer learning"
+      ],
+      "added_timestamp": 1798811292
+    },
     {
       "arxiv_id": "2612.48563",
       "title": "Risk-Averse Counterfactual Decision-Making under Bandit Feedback",
