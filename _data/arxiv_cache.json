@@ -1,5 +1,5 @@
 {
-  "last_fetch_timestamp": 1798844138,
+  "last_fetch_timestamp": 1798892711,
   "papers": [
     {
       "arxiv_id": "2612.49758",
@@ -789,31 +789,6 @@
       "arxiv_url": "https://arxiv.org/abs/2612.06064v1",
       "matched_by": [
         "topic:distributionally robust"
-      ],
-      "added_timestamp": 1796364367
-    },
-    {
-      "arxiv_id": "2612.05030",
-      "title": "A Rate-Adaptive Estimator using External Data",
-      "authors": [
-        "Yin Tang",
-        "Xingyu Yan",
-        "Yanyuan Ma"
-      ],
-      "abstract": "In many statistical applications, the available data are limited, but additional data that share similar underlying structures may be available from external sources. A variety of methods, including transfer learning and prediction-powered inference, have been developed to exploit such similarities to improve estimation efficiency while maintaining consistency. In this paper, we pursue a more ambitious goal: to improve not only estimation efficiency but also the convergence rate. We show that this can be achieved by combining estimators constructed from internal and external data through an unconventional weighting scheme. The resulting estimator, termed the Rate-Adaptive Estimator via External Data (RAVE), adapts its convergence rate to the quality of the external information, achieving faster convergence when the external information is sufficiently accurate while preserving consistency. Simulation studies support our theoretical findings. Two real-data applications further illustrate the competitive performance of RAVE.",
-      "published": "December 03, 2026",
-      "published_raw": "2026-12-03T05:38:07Z",
-      "updated_raw": "2026-12-03T05:38:07Z",
-      "categories": [
-        "stat.ME",
-        "math.ST",
-        "stat.ML"
-      ],
-      "primary_category": "stat.ME",
-      "pdf_link": "https://arxiv.org/pdf/2612.05030v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.05030v1",
-      "matched_by": [
-        "topic:transfer learning"
       ],
       "added_timestamp": 1796364367
     }
